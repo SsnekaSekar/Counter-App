@@ -1,0 +1,48 @@
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+.main__content {
+    display: flex;
+    flex-direction: column;
+    height: 350px;
+    width: 360px;
+    padding: 10px;
+    justify-content: center;
+    text-align: center;
+    background-color: #F3E5F5;
+    color: #3d0247;
+    border-radius: 5px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.main__cintainer__min-max-limit {
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.button-container {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    text-align: center;
+}
+
+button {
+    height: 35px;
+    width: 110px;
+    background: #9575CD;
+    color: white;
+    border: none;
+    font-size: 15px;
+    border-radius: 2px;
+}
+
+button:hover {
+    background-color: #7E57C2;
+}
